@@ -1,0 +1,6 @@
+NO ./Textures/north.xpm
+SO ./Textures/south.xpm
+WE ./Textures/west.xpm
+EA ./Textures/east.xpm
+F 144,238,144
+C 0,255,255
