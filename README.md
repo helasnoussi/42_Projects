@@ -47,3 +47,6 @@ To compile a project, move into the corresponding directory and run:
 
 ```bash
 make
+make clean
+make fclean
+make re
