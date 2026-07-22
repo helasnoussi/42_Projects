@@ -1,10 +1,5 @@
 # 42 Projects
 
-![GitHub repo size](https://img.shields.io/github/repo-size/helasnoussi/42_Projects?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/helasnoussi/42_Projects?style=for-the-badge)
-![GitHub top language](https://img.shields.io/github/languages/top/helasnoussi/42_Projects?style=for-the-badge)
-![License](https://img.shields.io/github/license/helasnoussi/42_Projects?style=for-the-badge)
-
 A collection of my projects completed as part of the **42 school curriculum**.
 
 ## Overview
