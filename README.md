@@ -50,3 +50,10 @@ make
 make clean
 make fclean
 make re
+Usage
+
+Each project has its own instructions and usage details.
+Please refer to the project-specific README or folder instructions when available.
+Author
+
+helasnoussi
