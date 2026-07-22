@@ -1,0 +1,85 @@
+✅ 1. Commandes simples (sans |, sans ;)
+./microshell /bin/ls
+./microshell /bin/echo hello
+./microshell /bin/echo hello world
+./microshell ./microshell   # exécutable relatif valide
+✔️ Vérifie execve simple
+✔️ Vérifie arguments
+✔️ Pas de PATH
+
+✅ 2. Commande inexistante
+./microshell salut
+./microshell /bin/does_not_exist
+Doit afficher :
+error: cannot execute salut
+✔️ Le programme CONTINUE (sauf fin)
+
+✅ 3. cd — cas valides
+./microshell cd /
+./microshell cd /bin
+./microshell cd ..
+✔️ Change bien le répertoire
+✔️ Pas de message d’erreur
+
+✅ 4. cd — erreurs (OBLIGATOIRES)
+./microshell cd
+./microshell cd a b
+error: cd: bad arguments
+./microshell cd doesnotexist
+./microshell cd /bin/ls
+error: cd: cannot change directory to doesnotexist
+✔️ Message EXACT
+✔️ Le shell continue
+
+✅ 5. ; — enchaînement simple
+./microshell /bin/echo one ";" /bin/echo two ";" /bin/echo three
+Sortie :
+one
+two
+three
+
+✅ 6. ; avec erreurs entre commandes
+./microshell /bin/echo start ";" salut ";" /bin/echo end
+sortie :
+start
+error: cannot execute salut
+end
+✔️ Continue malgré erreur
+
+✅ 7. Pipe simple
+./microshell /bin/ls "|" /usr/bin/wc -l
+./microshell /bin/echo hello "|" /usr/bin/wc -c
+✔️ Redirection stdout → stdin
+✔️ Pas de blocage
+
+✅ 8. Pipe multiple (IMPORTANT)
+./microshell /bin/echo hello world "|" /usr/bin/tr a-z A-Z "|" /usr/bin/wc -c
+✔️ Chaîne de pipes
+✔️ Peu de fd ouverts
+
+✅ 10. Stress test (fd + EOF)
+./microshell /bin/cat /dev/urandom "|" /usr/bin/head -c 10
+✔️ Se termine tout seul
+✔️ Pas de deadlock
+
+✅ 11. Beaucoup de pipes (limite fd)
+./microshell /bin/echo test \
+"|" /bin/cat "|" /bin/cat "|" /bin/cat "|" /bin/cat "|" /bin/cat \
+"|" /bin/cat "|" /bin/cat "|" /bin/cat "|" /bin/cat "|" /bin/cat
+✔️ Passe même avec < 30 fd
+✔️ Aucune fuite
+
+le microshell :
+
+Gère ; ✅
+
+Gère | ✅
+
+Gère cd ✅
+
+Affiche les messages d’erreur corrects ✅
+
+Ne bloque pas sur des flux binaires ou longs ✅
+
+Supporte des chaînes longues de pipes ✅
+
