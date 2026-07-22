@@ -1,0 +1,20 @@
+pourquoi ce conteneur a été choisi dans ex00 :
+
+Fichiers concernés : BitcoinExchange.hpp et BitcoinExchange.cpp.
+
+std::map<std::string,double> exchangeRatesstd::string,double exchangeRates :
+
+But : stocker un taux par date et pouvoir retrouver le taux pour une date donnée ou le taux le plus proche antérieur.
+Raison : std::map est trié par clé (ici la date au format YYYY-MM-DD), donc l'ordre lexicographique correspond à l'ordre chronologique — on peut utiliser find pour une date exacte et lower_bound / itérateur précédent pour obtenir le taux du jour le plus proche antérieur.
+Complexité : accès/insert/lookup en O(log n), stable et simple à utiliser pour des recherches par intervalle.
+Alternative non adaptée : std::unordered_map fournit accès O(1) mais n'a pas d'ordre — on ne peut pas facilement obtenir le "dernier taux avant la date".
+Autres options valables : un std::vector<std::pair<std::string,double>> trié + std::lower_bound fonctionnerait aussi (accès par binaire O(log n)), mais std::map évite de gérer manuellement l'insertion triée.
+MyContainer encapsulant un std::vector<T> :
+
+Raison : conteneur simple, stockage contigu pour accès indexé rapide (operator[]) et push_back amorti O(1).
+Propose une interface restreinte à base de std::vector — on pourrait utiliser directement std::vector sans wrapper.
+Alternative : std::deque si on avait besoin d'insertion frontale fréquente, mais ici vector est approprié.
+Résumé pratique :
+
+std::map choisi pour l'ordre et la capacité à chercher le précédent (comportement requis par getExchangeRate).
+std::vector (via MyContainer) choisi pour stockage séquentiel et accès par indice simple
