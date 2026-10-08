@@ -1,0 +1,280 @@
+{
+  "nav": {
+    "menu": "القائمة",
+    "scrollLeft": "التمرير لليسار",
+    "scrollRight": "التمرير لليمين"
+  },
+  "categories": {
+    "all": "الكل",
+    "music": "موسيقى",
+    "culture": "ثقافة",
+    "workshops": "ورش عمل",
+    "leisure": "رياضة وترفيه",
+    "others": "أخرى"
+  },
+  "common": {
+    "back": "رجوع",
+    "close": "إغلاق",
+    "closeNotification": "إغلاق الإشعار"
+  },
+  "events": {
+    "loading": "جارٍ تحميل الفعاليات...",
+    "noEvents": "لم يتم العثور على فعاليات",
+    "errors": {
+      "loadFailed": "حدث خطأ أثناء تحميل الفعالية",
+      "searchFailed": "تعذر تحميل النتائج."
+    }
+  },
+  "eventDetails": {
+    "defaultCategory": "فعالية",
+    "unknownDate": "تاريخ غير معروف",
+    "accessLink": "تفاصيل الفعالية",
+    "price": {
+      "free": "مجاني",
+      "feeBased": "مدفوع"
+    }
+  },
+  "eventPreview": {
+    "defaultAlt": "فعالية",
+    "seeDetails": "عرض التفاصيل",
+    "seeAllEvents": "عرض جميع الفعاليات ({{count}})",
+    "undefinedDate": "تاريخ غير محدد",
+    "start": "البداية",
+    "end": "النهاية",
+    "price": {
+      "free": "مجاني",
+      "feeBased": "مدفوع",
+      "unspecified": "السعر غير محدد"
+    }
+  },
+  "filters": {
+    "priceButton": "السعر",
+    "dateButton": "التاريخ",
+    "apply": "تطبيق",
+    "reset": "إعادة تعيين",
+    "allPrices": "الكل",
+    "free": "مجاني",
+    "feeBased": "مدفوع",
+    "resetDate": "إعادة تعيين التاريخ",
+    "searchButton": "بحث",
+    "searchPlaceholder": "العنوان، الوصف، المكان…"
+  },
+  "friends": {
+    "buttonTitle": "الأصدقاء",
+    "errorLoading": "خطأ في التحميل.",
+    "removing": "جارٍ الإزالة...",
+    "removeFriend": "إزالة صديق",
+    "addFriend": "إضافة صديق",
+    "errors": {
+      "sendFailed": "حدث خطأ أثناء الإرسال.",
+      "removeFailed": "حدث خطأ أثناء الإزالة."
+    }
+  },
+  "friendsModal": {
+    "notLoggedIn": "الرجاء تسجيل الدخول للوصول إلى قائمة أصدقائك.",
+    "pendingRequests": "الطلبات المعلقة ({{count}})"
+  },
+  "friendsSearchBar": {
+    "clearInput": "مسح البحث",
+    "placeholders": {
+      "default": "البحث عن صديق..."
+    }
+  },
+  "friendsList": {
+    "viewProfile": "عرض الملف الشخصي",
+    "noUsersFound": "لم يتم العثور على مستخدمين.",
+    "noFriends": "ابدأ بإضافة أصدقاء لرؤيتهم هنا !",
+    "searching": "جاري البحث..."
+  },
+  "friendsRequests": {
+    "noPendingRequests": "لا توجد طلبات صداقة معلقة.",
+    "accept": "قبول",
+    "reject": "رفض",
+    "fallbackUser": "مستخدم #{{id}}",
+    "errors": {
+      "acceptFailed": "حدث خطأ أثناء قبول الطلب.",
+      "rejectFailed": "حدث خطأ أثناء رفض الطلب."
+    },
+    "backToFriends": "العودة إلى الأصدقاء"
+  },
+  "chat": {
+    "title": "الدردشة",
+    "connectPrompt": "سجل الدخول لعرض الدردشة.",
+    "loadingMessages": "جاري تحميل الرسائل...",
+    "placeholder": "اكتب رسالتك...",
+    "errors": {
+      "loginRequiredToSend": "يجب تسجيل الدخول لإرسال رسالة.",
+      "loadMessages": "تعذّر تحميل الرسائل",
+      "sendMessage": "حدث خطأ أثناء إرسال الرسالة",
+      "tooManyMessages": "أنت ترسل رسائل كثيرة جدًا. يرجى الانتظار بضع ثوانٍ."
+    },
+    "sendMessage": "إرسال الرسالة"
+  },
+  "passwordModal": {
+    "title": "تغيير كلمة المرور",
+    "currentPassword": "كلمة المرور الحالية",
+    "currentPasswordPlaceholder": "كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "newPasswordPlaceholder": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور الجديدة",
+    "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+    "cancel": "إلغاء",
+    "changePassword": "تغيير كلمة المرور",
+    "loading": "جاري التحميل...",
+    "mismatchError": "كلمات المرور غير متطابقة.",
+    "incorrectPasswordError": "كلمة المرور الحالية غير صحيحة.",
+    "noPasswordSetError": "لا توجد كلمة مرور محددة لهذا الحساب.",
+    "serverError": "حدث خطأ أثناء تغيير كلمة المرور. يرجى المحاولة مرة أخرى.",
+    "lengthError": "يجب أن تتكون كلمة المرور من 8 إلى 72 حرفًا.",
+    "tooManyAttempts": "محاولات كثيرة جدًا. يرجى المحاولة مرة أخرى بعد دقيقة.",
+    "reloginRequired": "تم تغيير كلمة المرور. يرجى تسجيل الدخول مجددًا بكلمة المرور الجديدة."
+  },
+  "authModal": {
+    "loginTitle": "تسجيل الدخول",
+    "registerTitle": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "loginButton": "تسجيل الدخول",
+    "registerButton": "تسجيل",
+    "noAccount": "ليس لديك حساب؟",
+    "createOne": "أنشئ حساباً",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "signInLink": "تسجيل الدخول",
+    "loginWithGoogle": "تسجيل الدخول بواسطة جوجل",
+    "loginWith42": "تسجيل الدخول بواسطة 42",
+    "errors": {
+      "invalidCredentials": "بيانات الاعتماد غير صالحة",
+      "passwordMismatch": "كلمات المرور غير متطابقة",
+      "registrationError": "خطأ أثناء إنشاء الحساب",
+      "tooManyAttempts": "محاولات كثيرة جدًا. يرجى المحاولة مرة أخرى بعد دقيقة.",
+      "invalidUsername": "يجب أن يتكون اسم المستخدم من 3 إلى 20 حرفًا: أحرف أو أرقام أو _ أو -.",
+      "passwordLength": "يجب أن تتكون كلمة المرور من 8 إلى 72 حرفًا."
+    }
+  },
+  "authBtn": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "profile": "تعديل الملف الشخصي"
+  },
+  "oauth": {
+    "connecting": "جاري الاتصال...",
+    "errors": {
+      "account_exists": "يوجد حساب بالفعل بهذا البريد الإلكتروني. يرجى تسجيل الدخول بكلمة المرور الخاصة بك.",
+      "oauth_failed": "فشل تسجيل الدخول. يرجى المحاولة مرة أخرى."
+    }
+  },
+  "profileSettings": {
+    "title": "تعديل الملف الشخصي",
+    "username": "اسم المستخدم",
+    "choose": "اختر",
+    "changePassword": "تغيير كلمة المرور",
+    "saving": "جاري الحفظ...",
+    "saveError": "تعذر حفظ التغييرات",
+    "saveSuccess": "تم تحديث الملف الشخصي بنجاح.",
+    "preferredLanguage": "اللغة المفضلة",
+    "preferredCategory": "الفئة المفضلة",
+    "changePicture": "تغيير الصورة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "privacyTitle": "الخصوصية",
+    "downloadData": "تنزيل بياناتي",
+    "deleteAccount": "حذف حسابي",
+    "deleteEmailSent": "تم إرسال بريد إلكتروني للتأكيد. تحقق من صندوق الوارد لإكمال حذف حسابك.",
+    "exportError": "تعذر تصدير بياناتك",
+    "deleteRequestError": "تعذر إرسال بريد التأكيد",
+    "avatarAlt": "معاينة الصورة الرمزية"
+  },
+  "publicProfile": {
+    "title": "عرض الملف الشخصي",
+    "preferredLanguage": "اللغة المفضلة",
+    "preferredCategory": "الفئة المفضلة",
+    "notProvided": "غير متوفر"
+  },
+  "notifications": {
+    "defaultError": "حدث خطأ ما"
+  },
+  "likeButton": {
+    "loginRequired": "يجب تسجيل الدخول لإضافة حدث إلى المفضلة لديك",
+    "interested": "{{count}} مهتم"
+  },
+  "legal": {
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة",
+    "privacyButton": "الخصوصية",
+    "termsButton": "الشروط"
+  },
+  "legalContent": {
+    "privacyTitle": "سياسة الخصوصية",
+    "privacySubtitle": "آخر تحديث: سبتمبر 2026",
+    "section1Title": "1. المعلومات التي نجمعها",
+    "privacyText": "نجمع المعلومات التي تقدمها مباشرة عند إنشاء حساب، مثل اسم المستخدم وعنوان البريد الإلكتروني وصورة الملف الشخصي. كما نقوم بتخزين الفعاليات التي تحددها كمثيرة للاهتمام، والرسائل المتبادلة عبر الدردشة، بالإضافة إلى تفضيلاتك المتعلقة باللغة والفئة، وهي ضرورية لعمل تطبيق Ft_Transcendence.",
+    "section2Title": "2. كيف نستخدم معلوماتك",
+    "privacyUseText": "تُستخدم بياناتك حصريًا لتقديم خدماتنا وصيانتها وتحسينها، وإدارة مصادقة المستخدمين، وتفعيل الدردشة الفورية، وإدارة قائمة أصدقائك.",
+    "section3Title": "3. أمن البيانات",
+    "privacySecurityText": "نطبّق تدابير تقنية مناسبة لحماية بياناتك الشخصية من أي وصول أو تعديل أو إفصاح أو إتلاف غير مصرح به.",
+    "termsTitle": "شروط الاستخدام",
+    "termsSubtitle": "آخر تحديث: سبتمبر 2026",
+    "termsSection1Title": "1. قبول الشروط",
+    "termsText": "من خلال الوصول إلى Ft_Transcendence واستخدامه، فإنك توافق على الالتزام بشروط الاستخدام هذه وبجميع القوانين المعمول بها.",
+    "termsSection2Title": "2. سلوك المستخدم",
+    "termsUserConduct": "تتعهد بعدم استخدام المنصة للتحرش أو الإهانة أو إرسال رسائل مزعجة عبر نظام الدردشة، وكذلك بعدم محاولة الإخلال بأمن خوادم التطبيق وقاعدة بياناته.",
+    "termsSection3Title": "3. مسؤولية الحساب",
+    "termsAccountResponsibility": "أنت مسؤول عن الحفاظ على سرية بيانات اعتماد حسابك وعن جميع الأنشطة التي تحدث تحت حساب المستخدم الخاص بك."
+  },
+  "deleteConfirm": {
+    "title": "حذف حسابك",
+    "warning": "هذا الإجراء نهائي. سيؤدي إلى حذف ملفك الشخصي ورسائلك وأصدقائك، ولا يمكن التراجع عنه.",
+    "confirmButton": "حذف حسابي نهائيًا",
+    "deleting": "جارٍ الحذف…",
+    "cancel": "إلغاء والعودة",
+    "done": "تم حذف حسابك نهائيًا. جارٍ إعادة التوجيه…",
+    "invalidLink": "رابط التأكيد غير صالح أو مفقود.",
+    "error": "رابط التأكيد غير صالح أو منتهي الصلاحية. يرجى طلب الحذف مرة أخرى.",
+    "deletedElsewhere": "تم حذف حسابك.",
+    "mustLogin": "يجب تسجيل الدخول إلى هذا الحساب لتأكيد الحذف.",
+    "passwordLabel": "أدخل كلمة المرور",
+    "passwordRequired": "الرجاء إدخال كلمة المرور.",
+    "wrongPassword": "كلمة المرور غير صحيحة.",
+    "expired": "انتهت صلاحية رابط التأكيد هذا. يرجى طلب الحذف مرة أخرى."
+  },
+  "sidebar": {
+    "event": "فعالية",
+    "results": "النتائج",
+    "selectEvent": "اختر فعالية.",
+    "collapse": "طي الشريط الجانبي",
+    "expand": "توسيع الشريط الجانبي"
+  },
+  "search": {
+    "sort": {
+      "label": "ترتيب حسب",
+      "date": "التاريخ",
+      "title": "العنوان (أ-ي)",
+      "popularity": "الشعبية"
+    },
+    "order": {
+      "asc": "ترتيب تصاعدي",
+      "desc": "ترتيب تنازلي"
+    },
+    "resultsCount": "النتائج: {{count}}"
+  },
+  "pagination": {
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "label": "التنقل بين الصفحات"
+  },
+  "errors": {
+    "tooManyAttempts": "طلبات كثيرة جدًا. أعد المحاولة بعد قليل.",
+    "friendRequestExists": "يوجد بالفعل طلب صداقة أو صداقة مع هذا المستخدم.",
+    "friendRequestSelf": "لا يمكنك إضافة نفسك كصديق.",
+    "userNotFound": "المستخدم غير موجود.",
+    "usernameTaken": "اسم المستخدم هذا مستخدم بالفعل."
+  },
+  "languageSelector": {
+    "label": "اللغة"
+  },
+  "adminTools": {
+    "toggle": "أدوات الإدارة"
+  }
+}

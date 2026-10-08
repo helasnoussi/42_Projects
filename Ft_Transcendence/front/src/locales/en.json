@@ -1,0 +1,280 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "scrollLeft": "Scroll left",
+    "scrollRight": "Scroll right"
+  },
+  "categories": {
+    "all": "All",
+    "music": "Music",
+    "culture": "Culture",
+    "workshops": "Workshops",
+    "leisure": "Sports & Leisure",
+    "others": "Others"
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "closeNotification": "Close notification"
+  },
+  "events": {
+    "loading": "Loading events...",
+    "noEvents": "No events found",
+    "errors": {
+      "loadFailed": "Error loading the event",
+      "searchFailed": "Unable to load the results."
+    }
+  },
+  "eventDetails": {
+    "defaultCategory": "Event",
+    "unknownDate": "Unknown date",
+    "accessLink": "Event's details",
+    "price": {
+      "free": "Free",
+      "feeBased": "Paid"
+    }
+  },
+  "eventPreview": {
+    "defaultAlt": "Event",
+    "seeDetails": "View details",
+    "seeAllEvents": "View all {{count}} events",
+    "undefinedDate": "Undefined date",
+    "start": "Start",
+    "end": "End",
+    "price": {
+      "free": "Free",
+      "feeBased": "Paid",
+      "unspecified": "Price not specified"
+    }
+  },
+  "filters": {
+    "priceButton": "Price",
+    "dateButton": "Date",
+    "apply": "Apply",
+    "reset": "Reset",
+    "allPrices": "All",
+    "free": "Free",
+    "feeBased": "Fee-based",
+    "resetDate": "Reset",
+    "searchButton": "Search",
+    "searchPlaceholder": "Title, description, venue…"
+  },
+  "friends": {
+    "buttonTitle": "Friends",
+    "errorLoading": "Error loading.",
+    "removing": "Removing...",
+    "removeFriend": "Remove Friend",
+    "addFriend": "Add Friend",
+    "errors": {
+      "sendFailed": "Error during sending.",
+      "removeFailed": "Error during removal."
+    }
+  },
+  "friendsModal": {
+    "notLoggedIn": "Please log in to access your friends list.",
+    "pendingRequests": "Pending Requests ({{count}})"
+  },
+  "friendsSearchBar": {
+    "clearInput": "Clear search input",
+    "placeholders": {
+      "default": "Search a friend..."
+    }
+  },
+  "friendsList": {
+    "viewProfile": "View profile",
+    "noUsersFound": "No users found.",
+    "noFriends": "Start adding friends to see them here !",
+    "searching": "Searching..."
+  },
+  "friendsRequests": {
+    "noPendingRequests": "No pending friend requests.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "fallbackUser": "User #{{id}}",
+    "errors": {
+      "acceptFailed": "Failed to accept friend request.",
+      "rejectFailed": "Failed to reject friend request."
+    },
+    "backToFriends": "Back to friends"
+  },
+  "chat": {
+    "title": "Chat",
+    "connectPrompt": "Connect to view chat.",
+    "loadingMessages": "Loading messages...",
+    "placeholder": "Type your message...",
+    "errors": {
+      "loginRequiredToSend": "You must be logged in to send a message.",
+      "loadMessages": "Failed to load messages",
+      "sendMessage": "Error while trying to send the message",
+      "tooManyMessages": "You are sending too many messages. Please wait a few seconds."
+    },
+    "sendMessage": "Send message"
+  },
+  "passwordModal": {
+    "title": "Change Password",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Current Password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "New password",
+    "confirmPassword": "Confirm New Password",
+    "confirmPasswordPlaceholder": "Confirm password",
+    "cancel": "Cancel",
+    "changePassword": "Change Password",
+    "loading": "Loading...",
+    "mismatchError": "Passwords do not match.",
+    "incorrectPasswordError": "The current password is incorrect.",
+    "noPasswordSetError": "No password is set for this account.",
+    "serverError": "An error occurred while changing the password. Please try again.",
+    "lengthError": "Password must be between 8 and 72 characters.",
+    "tooManyAttempts": "Too many attempts. Please try again in a minute.",
+    "reloginRequired": "Password changed. Please log in again with your new password."
+  },
+  "authModal": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create Account",
+    "email": "Email",
+    "username": "Username",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "loginButton": "Log in",
+    "registerButton": "Register",
+    "noAccount": "No account?",
+    "createOne": "Create one",
+    "alreadyHaveAccount": "Already have an account?",
+    "signInLink": "Sign in",
+    "loginWithGoogle": "Log in with Google",
+    "loginWith42": "Log in with 42",
+    "errors": {
+      "invalidCredentials": "Invalid credentials",
+      "passwordMismatch": "Non matching passwords",
+      "registrationError": "Error creating account",
+      "tooManyAttempts": "Too many attempts. Please try again in a minute.",
+      "invalidUsername": "Username must be 3 to 20 characters: letters, digits, _ or -.",
+      "passwordLength": "Password must be between 8 and 72 characters."
+    }
+  },
+  "authBtn": {
+    "login": "Login",
+    "logout": "Logout",
+    "profile": "Profile"
+  },
+  "oauth": {
+    "connecting": "Connecting...",
+    "errors": {
+      "account_exists": "An account already exists with this email. Please log in with your password.",
+      "oauth_failed": "Login failed. Please try again."
+    }
+  },
+  "profileSettings": {
+    "title": "Edit Profile",
+    "username": "Username",
+    "choose": "Choose",
+    "changePassword": "Change Password",
+    "saving": "Saving...",
+    "saveError": "Unable to save changes",
+    "saveSuccess": "Profile updated successfully.",
+    "preferredLanguage": "Preferred Language",
+    "preferredCategory": "Preferred Category",
+    "changePicture": "Change Picture",
+    "cancel": "Cancel",
+    "save": "Save",
+    "privacyTitle": "Privacy",
+    "downloadData": "Download my data",
+    "deleteAccount": "Delete my account",
+    "deleteEmailSent": "A confirmation email has been sent. Check your inbox to finish deleting your account.",
+    "exportError": "Unable to export your data",
+    "deleteRequestError": "Unable to send the confirmation email",
+    "avatarAlt": "Avatar preview"
+  },
+  "publicProfile": {
+    "title": "View Profile",
+    "preferredLanguage": "Preferred Language",
+    "preferredCategory": "Preferred Category",
+    "notProvided": "Not provided"
+  },
+  "notifications": {
+    "defaultError": "An error occurred"
+  },
+  "likeButton": {
+    "loginRequired": "You need to be logged in to add an event to your favorites",
+    "interested": "{{count}} interested"
+  },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "privacyButton": "Privacy",
+    "termsButton": "Terms"
+  },
+  "legalContent": {
+    "privacyTitle": "Privacy Policy",
+    "privacySubtitle": "Last updated: September 2026",
+    "section1Title": "1. Information We Collect",
+    "privacyText": "We collect the information you provide directly when creating an account, such as your username, email address, and profile avatar. We also store the events you mark as interesting, messages exchanged via chat, as well as your language and category preferences, necessary for Ft_Transcendence to function.",
+    "section2Title": "2. How We Use Your Information",
+    "privacyUseText": "Your data is used exclusively to provide, maintain, and improve our services, manage user authentication, enable real-time chat, and manage your friends list.",
+    "section3Title": "3. Data Security",
+    "privacySecurityText": "We implement appropriate technical measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction.",
+    "termsTitle": "Terms of Service",
+    "termsSubtitle": "Last updated: September 2026",
+    "termsSection1Title": "1. Acceptance of Terms",
+    "termsText": "By accessing and using Ft_Transcendence, you agree to be bound by these terms of service and all applicable laws.",
+    "termsSection2Title": "2. User Conduct",
+    "termsUserConduct": "You agree not to use the platform to harass, insult, or send disruptive messages via the chat system, nor to attempt to compromise the security of the application's servers and database.",
+    "termsSection3Title": "3. Account Responsibility",
+    "termsAccountResponsibility": "You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your user account."
+  },
+  "deleteConfirm": {
+    "title": "Delete your account",
+    "warning": "This is permanent. It removes your profile, messages, and friendships, and cannot be undone.",
+    "confirmButton": "Permanently delete my account",
+    "deleting": "Deleting…",
+    "cancel": "Cancel and go back",
+    "done": "Your account has been permanently deleted. Redirecting…",
+    "invalidLink": "Invalid or missing confirmation link.",
+    "error": "The confirmation link is invalid or expired. Please request deletion again.",
+    "deletedElsewhere": "Your account has been deleted.",
+    "mustLogin": "You must be logged in to this account to confirm deletion.",
+    "passwordLabel": "Enter your password",
+    "passwordRequired": "Please enter your password.",
+    "wrongPassword": "Incorrect password.",
+    "expired": "This confirmation link has expired. Please request deletion again."
+  },
+  "sidebar": {
+    "event": "Event",
+    "results": "Results",
+    "selectEvent": "Select an event.",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "search": {
+    "sort": {
+      "label": "Sort by",
+      "date": "Date",
+      "title": "Title (A-Z)",
+      "popularity": "Popularity"
+    },
+    "order": {
+      "asc": "Ascending order",
+      "desc": "Descending order"
+    },
+    "resultsCount": "Results: {{count}}"
+  },
+  "pagination": {
+    "previous": "Previous page",
+    "next": "Next page",
+    "label": "Pagination"
+  },
+  "errors": {
+    "tooManyAttempts": "Too many requests. Please try again in a moment.",
+    "friendRequestExists": "A friend request or friendship already exists with this user.",
+    "friendRequestSelf": "You cannot add yourself as a friend.",
+    "userNotFound": "User not found.",
+    "usernameTaken": "This username is already taken."
+  },
+  "languageSelector": {
+    "label": "Language"
+  },
+  "adminTools": {
+    "toggle": "Admin tools"
+  }
+}
